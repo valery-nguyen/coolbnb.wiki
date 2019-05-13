@@ -3,24 +3,24 @@ Our components are organized as follows:
 
 * `Root`
   - `App`
-    - `Header`
-      - `HeaderSearchForm`
+    - `NavBar`
+      - `AutoComplete`
         - `FormOptions`
+        - `LoggedInNavMenuContainer` or `LoggedOutNavMenuContainer`
+          - `LoginFormContainer`
+          - `SignupFormContainer`
     - (main component goes here)
 
 The following routes, defined in App, will render components nested under the main component:
 
 * `/`
-  - `Splash`
-* `/login`
-  - `SessionForm`
-* `/signup`
-  - `SessionForm`
+  - `MainPage`
+  - `Footer`
 * `/spots`
-  - `SpotsIndex`
   - `SpotsIndexItem`
+  - `MapContainer`
 * `/spots/:spot_id`
-  - `SpotItem`
-  - `BookingForm`
-* `/users/:user_id`
-  - `UserBookings`
+  - `ReservationForm`
+  - `Footer`
+* `/profile`
+  - `Footer`
