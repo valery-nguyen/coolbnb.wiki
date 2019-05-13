@@ -7,6 +7,7 @@
 | id  | integer  | not null, primary key |
 | host_id | integer | not null |
 | name | string | not null |
+| images | array of integers | not null |
 | description | text | not null |
 | lng | float | not null |
 | lat | float | not null |
@@ -23,7 +24,8 @@
 | column name  | data type | details |
 | ------------- | ------------- | ------------- |
 | id  | integer  | not null, primary key  |
-| spot_id  | integer  | not null, indexed |
+| spot  | integer  | not null |
+| img_url  | string  | not null |
 | created_at  | datetime  | not null |
 
 ## users
@@ -34,8 +36,7 @@
 | handle  | string  | not null, indexed, unique  |
 | email  | string  | not null, indexed, unique  |
 | password  | string  | not null  |
-| description | text | |
-| created_at  | datetime  | not null |
+| date  | datetime  | not null |
 
 ## bookings
 
@@ -44,6 +45,7 @@
 | id  | integer  | not null, primary key  |
 | user_id  | integer  | not null, indexed |
 | spot_id  | integer  | not null, indexed |
+| guest_count  | integer  | not null |
 | start_date | date | not null |
 | end_date | date | not null |
 | created_at  | datetime  | not null |
